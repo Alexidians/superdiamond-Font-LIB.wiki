@@ -1,3 +1,3 @@
 Here you will learn how to load fonts. this is very simple.
 
-to load a font. you use: `SDFonts.load("https://alexidians.github.io/superdiamond-Font-LIB/fonts/striketrough.json", "Striketrough")`. as you can see. there are two parameters. the first one is the url of the font. it is a json file containing font metadata for generation. when loaded. it is stored for generation. the second parameter is the name of the font. it is mostly used as a identifier for that loaded font.
+to load a font. you use: `await SDFonts.load("https://alexidians.github.io/superdiamond-Font-LIB/fonts/striketrough.json", "Striketrough")`. as you can see. there are two parameters. the first one is the url of the font. it is a json file containing font metadata for generation. when loaded. it is stored for generation. the second parameter is the name of the font. it is mostly used as a identifier for that loaded font.
