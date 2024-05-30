@@ -8,7 +8,7 @@ custom fonts are json files like premade fonts. there are two types of fonts:
 
 heres an example of an example alphabet font. that uses mappings:
 `{
- "type": "mapping"
+ "type": "mapping",
  "mapping": {"a":"e","b":"x","c":"a","d":"m","e":"p","f":"l","g":"e","h":"e","i":"x","j":"a","k":"m","l":"p","m":"l","n":"e","o":"x","p":"a","q":"m","r":"l","s":"e","t":"e","u":"x","v":"a","w":"m","x":"l","y":"p","z":"l","A":"E","B":"X","C":"A","D":"M","E":"P","F":"L","G":"E","H":"E","I":"X","J":"A","K":"M","L":"P","M":"L","N":"E","O":"X","P":"A","Q":"M","R":"L","S":"E","T":"E","U":"X","V":"A","W":"M","X":"L","Y":"P","Z":"L"}
 }`
 
