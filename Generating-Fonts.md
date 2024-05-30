@@ -1,0 +1,3 @@
+to generate a font. you need one loaded.
+
+to generate a font. you use: `SDFonts.GenFont("Striketrough", "Hello, World!")`. theres two parameters. (sometimes more with custom fonts.). the first one is the font name of the font that you loaded. its identified by that. the second one is the text to generate for the font. the function will return the string for the generated text (can be a promise for custom fonts. but it shouldnt be.).
